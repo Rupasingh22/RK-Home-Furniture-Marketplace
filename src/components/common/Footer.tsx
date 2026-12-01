@@ -151,7 +151,7 @@ export const Footer: React.FC = () => {
             </li>
             <li className="flex items-center gap-2.5">
               <Phone className="w-4 h-4 text-[#C8A97E] flex-shrink-0" />
-              <span>+1 (800) 845-9200 (Concierge Desk)</span>
+              <span>+91 9153832633 </span>
             </li>
             <li className="flex items-center gap-2.5">
               <Mail className="w-4 h-4 text-[#C8A97E] flex-shrink-0" />
