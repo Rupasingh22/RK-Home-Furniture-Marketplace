@@ -92,11 +92,8 @@ export const Header: React.FC = () => {
               RK
             </div>
             <div className="flex flex-col">
-              <span className="font-serif text-lg sm:text-2xl font-semibold tracking-wide text-[#2B1D15] group-hover:text-[#C8A97E] transition-colors leading-none">
+              <span className="font-serif text-lg sm:text-1xl font-semibold tracking-wide text-[#2B1D15] group-hover:text-[#C8A97E] transition-colors leading-none">
                 RK HOME &amp; FURNITURE
-              </span>
-              <span className="text-[9px] sm:text-[10px] tracking-[0.25em] uppercase text-[#8C7E72] mt-0.5">
-                Luxury Marketplace
               </span>
             </div>
           </Link>
@@ -135,7 +132,7 @@ export const Header: React.FC = () => {
                           animate={{ opacity: 1, y: 0, scale: 1 }}
                           exit={{ opacity: 0, y: 8, scale: 0.98 }}
                           transition={{ duration: 0.2 }}
-                          className="absolute top-full left-1/2 -translate-x-1/2 w-[740px] bg-white rounded-2xl shadow-2xl border border-[#EFE8DD] p-6 z-50 grid grid-cols-2 gap-4"
+                          className="absolute top-full left-1/2 -translate-x-1/2 w-[540px] bg-white rounded-2xl shadow-2xl border border-[#EFE8DD] p-6 z-50 grid grid-cols-2 gap-4"
                         >
                           <div className="col-span-2 pb-3 mb-1 border-b border-[#F4EFE6] flex items-center justify-between">
                             <span className="text-xs uppercase tracking-widest text-[#8C7E72] font-semibold">
